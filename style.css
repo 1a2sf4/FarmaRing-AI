@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap');
+
+:root {
+  --ink: #12233d;
+  --muted: #5b6b84;
+  --blue: #3f6fd8;
+  --glass: rgba(255, 255, 255, .62);
+  --line: rgba(255, 255, 255, .9);
+  --shadow: 0 12px 32px rgba(63, 95, 160, .10);
+}
+
+/* Fondo: degradado suave azul y rosa */
+[data-testid="stAppViewContainer"] {
+  background:
+    radial-gradient(circle at 0% 100%, #f3d9ef 0, transparent 42%),
+    radial-gradient(circle at 90% 0%, #cfe4fb 0, transparent 48%),
+    #f1f4fa;
+}
+[data-testid="stHeader"] { background: transparent; }
+
+html, body, .stApp, h1, h2, h3, p, label, button, input, textarea {
+  font-family: 'Inter Tight', sans-serif;
+}
+.stApp, h1, h2, h3 { color: var(--ink); }
+h1, h2, h3 { font-weight: 600; letter-spacing: -.02em; }
+
+/* Barra lateral de vidrio */
+[data-testid="stSidebar"] {
+  background: var(--glass);
+  backdrop-filter: blur(18px);
+  border-right: 1px solid var(--line);
+}
+
+/* Botones tipo píldora  */
+.stButton > button {
+  background: #927bd2;
+  border: 1px solid #d9e2f2;
+  border-radius: 999px;
+}
+.stButton > button, .stButton > button p { color: var(--ink); }
+.stButton > button:hover { border-color: var(--blue); }
+
+/* Pestañas */
+.stTabs [data-baseweb="tab-list"] {
+  gap: 4px;
+  padding: 5px;
+  width: fit-content;
+  max-width: 100%;
+  background: var(--glass);
+  border-radius: 999px;
+}
+.stTabs [data-baseweb="tab"] { height: 38px; padding: 0 18px; border-radius: 999px; }
+.stTabs [aria-selected="true"] { background: var(--ink); }
+.stTabs [aria-selected="true"] p { color: #ffffff; }
+.stTabs [data-baseweb="tab-highlight"],
+.stTabs [data-baseweb="tab-border"] { display: none; }
+
+/* Entradas */
+.stTextArea textarea {
+  background: #fff;
+  color: var(--ink);
+  border-radius: 16px;
+}
+
+/* Encabezado: sin bloque azul, título grande sobre el fondo */
+.fr-hero { padding: 40px 8px 28px; }
+.fr-hero h1 { font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1; margin: 0; }
+.fr-hero p { color: var(--muted); font-size: 1.1rem; max-width: 46ch; }
+
+/* Tarjetas de métricas (st.metric o HTML propio) */
+[data-testid="stMetric"], .fr-card {
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+}
+[data-testid="stMetricValue"], .fr-card strong { font-size: 2.2rem; color: var(--ink); }
+
+/* Alertas de interacción */
+.fr-alert {
+  background: #fff;
+  border-radius: 20px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+.fr-badge { border-radius: 999px; padding: 3px 12px; font-size: .75rem; font-weight: 600; }
+.fr-badge.critical { background: #fde4e7; color: #a8172f; }
+.fr-badge.major { background: #fff0d9; color: #8a4b00; }
+
+/* Nota farmacéutica: clara y sin texto cortado */
+.fr-note, .stCode pre {
+  background:   #b795f5;
+  color: var(--ink);
+  border-radius: 20px;
+  padding: 20px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.stCode code, .stCode code span { white-space: pre-wrap; color: var(--ink); }
+
+/* ===== Clases de app.py ===== */
+.hero-banner { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 8px 32px; }
+.hero-banner h1 { font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1; margin: 0; }
+.hero-banner p { color: var(--muted); font-size: 1.15rem; max-width: 42ch; margin-top: 12px; }
+
+/* Cápsula hecha solo con CSS */
+.capsule {
+  flex: none; width: 96px; height: 220px; margin-right: 12%; border-radius: 999px;
+  transform: rotate(35deg);
+  background:
+    linear-gradient(90deg, rgba(255,255,255,0) 8%, rgba(255,255,255,.55) 28%, rgba(255,255,255,0) 50%),
+    linear-gradient(#8fb4f5 0 49%, #fff 49% 51%, #e6e3f1 51%);
+  box-shadow: inset -14px -8px 26px rgba(40,60,130,.22), 0 30px 50px rgba(63,95,160,.25);
+}
+@media (max-width: 700px) { .capsule { display: none; } }
+
+.panel-card {
+  background: var(--glass); border: 1px solid var(--line); border-radius: 24px;
+  padding: 24px; box-shadow: var(--shadow); height: 100%;
+}
+[data-testid="stMetric"] { height: 100%; }
+.stDownloadButton > button { border-radius: 999px; }

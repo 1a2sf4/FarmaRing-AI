@@ -1,0 +1,7 @@
+Patient_ID,Age,eGFR,Medications
+WARD-01,76,34,"Warfarin 5mg, Ibuprofen 400mg, Omeprazole 20mg"
+WARD-02,69,58,"Clarithromycin 500mg, Simvastatin 40mg, Aspirin 81mg"
+WARD-03,82,24,"Metformin 850mg, Atorvastatin 20mg"
+WARD-04,64,61,"Omeprazole 20mg, Clopidogrel 75mg"
+WARD-05,47,92,"Sertraline 50mg, Azithromycin 500mg"
+WARD-06,71,44,"Lisinopril 10mg, Spironolactone 25mg"
