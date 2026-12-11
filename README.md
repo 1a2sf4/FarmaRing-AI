@@ -4,7 +4,7 @@
 
 **FarmaRing AI** is an explainable clinical decision-support application designed to detect hazardous drug-drug interactions (DDIs), renal dosing contraindications, and polypharmacy risks in real time for outpatient clinics, community pharmacies, and hospital wards.
 
-**Live Web Application:** https://streamlit.app
+**Live Web Application:** https://farmaring-ai.streamlit.app/
 
 ---
 
@@ -42,7 +42,7 @@ An AI assistant (Google Gemini) was used to brainstorm UI layout structure, refi
 
 ## How to Run Locally
 ```bash
-git clone https://github.com
+git clone https://github.com/1a2sf4/FarmaRing-AI.git
 cd FarmaRing-AI
 pip install -r requirements.txt
 streamlit run app.py
